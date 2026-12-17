@@ -7,5 +7,6 @@ This Power BI project answers these questions using 1,500 transactions recorded 
 
 ## Business Questions 
 **1. Does income cover expenses?**
+
 No. Income was €734K against €1.23M in expenses, a net deficit of €493K. Income covered about 60% of spending.
 
