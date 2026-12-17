@@ -56,4 +56,7 @@ Only 2 of 20: Q4 2021 (+€20K) and Q1 2023 (+€7K).
 - **No single cost dominates:** the largest expense category, Travel, is only about 14% of total spending.
 - **Income sources are unclear:** about half of income is recorded as "Other", which limits analysis of where money comes from.
 
+## Dashboard Preview
+<a href="https://github.com/Tayyar-git/Income-Expense-Analysis-Dashboard-/blob/main/Income%20%26%20Expense%20Analysis%20Dashboard.png?raw=true">View Dashboard</a>
+
 
