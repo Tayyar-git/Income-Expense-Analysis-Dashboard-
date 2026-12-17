@@ -15,10 +15,10 @@ No. Income was €734K against €1.23M in expenses, a net deficit of €493K. I
 | Year | Income | Expense | Net |
 |---|---|---|---|
 | 2020 | €102K | €256K | -€154K |
-| 2021 | €150K | €219K | -€68K |
+| 2021 | €150K | €219K | -€69K |
 | 2022 | €148K | €257K | -€109K |
-| 2023 | €161K | €244K | -€84K |
-| 2024 | €173K | €252K | -€78K |
+| 2023 | €161K | €244K | -€83K |
+| 2024 | €173K | €252K | -€79K |
 
 **3. Which categories cost the most?**
 
