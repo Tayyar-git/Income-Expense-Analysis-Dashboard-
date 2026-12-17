@@ -48,4 +48,12 @@ Only 2 of 20: Q4 2021 (+€20K) and Q1 2023 (+€7K).
 - Top 10 transactions table
 - Slicers for date, category and type
 
+## Key Insights
+- **Expenses outweigh income:** income covered only about 60% of spending, leaving a €493K deficit over five years.
+- **Coverage is better than in 2020, but has stalled:** income covered about 40% of expenses in 2020 and 69% in 2024, roughly the same level as in 2021.
+- **Income drove the improvement:** it grew 69% from 2020 to 2024, while expenses fell only 2%.
+- **Deficits are persistent:** expenses exceeded income in 18 of 20 quarters.
+- **No single cost dominates:** the largest expense category, Travel, is only about 14% of total spending.
+- **Income sources are unclear:** about half of income is recorded as "Other", which limits analysis of where money comes from.
+
 
