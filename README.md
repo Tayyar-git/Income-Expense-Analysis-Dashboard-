@@ -20,4 +20,15 @@ No. Income was €734K against €1.23M in expenses, a net deficit of €493K. I
 | 2023 | €161K | €244K | -€84K |
 | 2024 | €173K | €252K | -€78K |
 
+**3. Which categories cost the most?**
+
+Travel (€169K), Rent (€162K) and Food & Drink (€159K). All eight expense categories fall between €145K and €170K.
+
+**4. Which calendar months are weakest and strongest (2020–2024 combined)?**
+
+June had the largest deficit (-€60K) and March the smallest (-€13K).
+
+**5. Were any quarters positive?**
+
+Only 2 of 20: Q4 2021 (+€20K) and Q1 2023 (+€7K).
 
