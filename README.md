@@ -1,2 +1,4 @@
-# Income-Expense-Analysis-Dashboard-
-Power BI dashboard analyzing 1,500 income and expense transactions (2020–2024) to track trends, spending categories and net balance.
+# Income & Expense Analysis Dashboard 
+
+## Overview
+This project analyzes 1,500 transactions from January 2020 to December 2024 to understand income, spending and the gap between them. 
