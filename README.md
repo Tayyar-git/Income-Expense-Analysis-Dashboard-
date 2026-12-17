@@ -1,4 +1,4 @@
 # Income & Expense Analysis Dashboard 
 
 ## Overview
-This project analyzes 1,500 transactions from January 2020 to December 2024 to understand income, spending and the gap between them. 
+This Power BI project answers these questions using 1,500 transactions recorded between January 2020 and December 2024.The interactive dashboard tracks income, expenses and net balance over time, compares spending across categories and highlights the highest-value transactions. The analysis shows that income grew 69% from 2020 to 2024, yet expenses exceeded income in every year, leaving a total deficit of €493K. These findings lead to recommendations on budgeting and tracking.
