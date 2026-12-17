@@ -10,3 +10,14 @@ This Power BI project answers these questions using 1,500 transactions recorded 
 
 No. Income was €734K against €1.23M in expenses, a net deficit of €493K. Income covered about 60% of spending.
 
+**2. How did performance change by year?**
+
+| Year | Income | Expense | Net |
+|---|---|---|---|
+| 2020 | €102K | €256K | -€154K |
+| 2021 | €150K | €219K | -€68K |
+| 2022 | €148K | €257K | -€109K |
+| 2023 | €161K | €244K | -€84K |
+| 2024 | €173K | €252K | -€78K |
+
+
