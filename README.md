@@ -65,4 +65,7 @@ Only 2 of 20: Q4 2021 (+€20K) and Q1 2023 (+€7K).
 - **Clarify the "Other" category:** at €371K, it is the largest amount in the category chart, so split it into clearer income sources.
 - **Monitor the trend regularly:** use the quarterly chart to spot periods when expenses rise above income.
 
+## Conclusion
+Between 2020 and 2024, expenses exceeded income every year, creating a total deficit of €493K. Income grew 69%, which narrowed the gap but did not close it. This Power BI dashboard makes the gap visible and shows where to act: growing income, reviewing major spending categories and monitoring the trend regularly.
+
 
