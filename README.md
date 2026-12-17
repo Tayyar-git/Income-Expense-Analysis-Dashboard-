@@ -40,4 +40,12 @@ Only 2 of 20: Q4 2021 (+€20K) and Q1 2023 (+€7K).
  * Power Query (data cleaning and preparation)
  * DAX (KPI measures)
  * CSV dataset
+## Dashboard Features
+- KPI cards: total expense, total income, total amount, net profit, transaction count
+- Monthly income and expense trend
+- Amount by category chart
+- Quarterly performance line chart with a range slider
+- Top 10 transactions table
+- Slicers for date, category and type
+
 
