@@ -59,4 +59,10 @@ Only 2 of 20: Q4 2021 (+€20K) and Q1 2023 (+€7K).
 ## Dashboard Preview
 <a href="https://github.com/Tayyar-git/Income-Expense-Analysis-Dashboard-/blob/main/Income%20%26%20Expense%20Analysis%20Dashboard.png?raw=true">View Dashboard</a>
 
+## Recommendations
+- **Reduce the overall gap:** expenses (€1.23M) are far higher than income (€734K), so review both spending and income.
+- **Review the highest spending categories:** start with Travel (€169K) and Food & Drink (€159K).
+- **Clarify the "Other" category:** at €371K, it is the largest amount in the category chart, so split it into clearer income sources.
+- **Monitor the trend regularly:** use the quarterly chart to spot periods when expenses rise above income.
+
 
