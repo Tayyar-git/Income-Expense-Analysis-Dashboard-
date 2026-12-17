@@ -35,3 +35,9 @@ Only 2 of 20: Q4 2021 (+€20K) and Q1 2023 (+€7K).
 ## Dataset
 -<a href="https://github.com/Tayyar-git/Income-Expense-Analysis-Dashboard-/blob/main/Finance_Dataset.csv">Dataset</a>
 
+## Tools Used
+ * Power BI Desktop
+ * Power Query (data cleaning and preparation)
+ * DAX (KPI measures)
+ * CSV dataset
+
