@@ -4,3 +4,8 @@
 This Power BI project answers these questions using 1,500 transactions recorded between January 2020 and December 2024.The interactive dashboard tracks income, expenses and net balance over time, compares spending across categories and highlights the highest-value transactions. The analysis shows that income grew 69% from 2020 to 2024, yet expenses exceeded income in every year, leaving a total deficit of €493K. These findings lead to recommendations on budgeting and tracking.
 
 ![Dashboard](https://github.com/Tayyar-git/Income-Expense-Analysis-Dashboard-/blob/main/Income%20%26%20Expense%20Analysis%20Dashboard.png?raw=true)
+
+## Business Questions 
+**1. Does income cover expenses?**
+No. Income was €734K against €1.23M in expenses, a net deficit of €493K. Income covered about 60% of spending.
+
